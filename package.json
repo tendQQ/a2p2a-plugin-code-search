@@ -1,0 +1,24 @@
+{
+  "name": "@a2p2a/plugin-code-search",
+  "version": "1.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "peerDependencies": {
+    "a2p2a-agents": ">=0.1.1"
+  },
+  "dependencies": {
+    "@vscode/ripgrep": "1.18.0"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "copy.mjs",
+    "index.mjs",
+    "shen-plugin.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tendQQ/a2p2a-plugin-code-search.git"
+  },
+  "private": false
+}
